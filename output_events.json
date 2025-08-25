@@ -1,0 +1,20 @@
+[
+  {
+    "host": "server1",
+    "message": "camr_id=APP001 destination=vision User login succeeded for user=alice",
+    "camr_id": "APP001",
+    "destination": "vision"
+  },
+  {
+    "host": "server2",
+    "message": "camr_id=APP002 destination=oip Database connection failed",
+    "camr_id": "APP002",
+    "destination": "oip"
+  },
+  {
+    "host": "server4",
+    "message": "camr_id=UNKNOWN destination=oip System started",
+    "camr_id": "UNKNOWN",
+    "destination": "oip"
+  }
+]

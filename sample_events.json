@@ -1,0 +1,14 @@
+[
+  {
+    "host": "server1",
+    "message": "User login succeeded for user=alice"
+  },
+  {
+    "host": "server2",
+    "message": "Database connection failed"
+  },
+  {
+    "host": "server4",
+    "message": "System started"
+  }
+]

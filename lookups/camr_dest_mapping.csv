@@ -1,0 +1,5 @@
+host,camr_id,destination
+server1,APP001,vision
+server2,APP002,oip
+server3,APP003,vision
+*,UNKNOWN,oip
